@@ -77,7 +77,7 @@
 
 #### Dependency Updates
   - Bumps [cross-spawn](https://github.com/moxystudio/node-cross-spawn) from 
-    7.0.6 to 7.1.2. (#419)
+    7.0.6 to 7.1.2. ([#419](https://github.com/uc-cdis/guppy/pull/419))
 
 #### Improvements
   - Updated the Dockerfile to bring it in line with other changes being made. 
